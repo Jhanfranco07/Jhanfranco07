@@ -45,6 +45,22 @@ Soy desarrollador fullstack y estudiante de Ingeniería de Sistemas en Lima, Per
       <p><a href="https://huellalimpia.vercel.app"><b>Abrir app</b></a> &nbsp; <a href="https://github.com/Jhanfranco07/HuellaLimpia">Ver código</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://zona-oscura-usil.vercel.app"><img src="assets/zonaoscura.webp" width="100%" alt="Portada de ZonaOscura" /></a>
+      <h3>ZonaOscura</h3>
+      <p>Los vecinos reportan calles con poca luz, las ven en un mapa y siguen cada caso. La municipalidad prioriza desde su panel.</p>
+      <p><i>Next.js, TypeScript, Prisma, PostgreSQL, MapLibre</i></p>
+      <p><a href="https://zona-oscura-usil.vercel.app"><b>Abrir app</b></a> &nbsp; <a href="https://github.com/Jhanfranco07/ZonaOscura">Ver código</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://neuro-ciam.vercel.app"><img src="assets/neurociam.webp" width="100%" alt="Portada de NeuroCIAM" /></a>
+      <h3>NeuroCIAM</h3>
+      <p>Prototipo de evaluaciones cognitivas y seguimiento para adultos mayores, con alertas y reportes para el personal.</p>
+      <p><i>React, Vite, TypeScript</i></p>
+      <p><a href="https://neuro-ciam.vercel.app"><b>Abrir app</b></a> &nbsp; <a href="https://github.com/Jhanfranco07/NeuroCIAM">Ver código</a></p>
+    </td>
+  </tr>
 </table>
 
 ### Más proyectos
@@ -52,8 +68,6 @@ Soy desarrollador fullstack y estudiante de Ingeniería de Sistemas en Lima, Per
 | Proyecto | Qué hace | Hecho con |
 |---|---|---|
 | [**PachaBot**](https://github.com/Jhanfranco07/PACHABOT) | Asistente para trámites municipales que responde citando ordenanzas. En desarrollo. | Python, FastAPI, RAG |
-| [**ZonaOscura**](https://github.com/Jhanfranco07/ZonaOscura) ([app](https://zona-oscura-usil.vercel.app)) | Reporte ciudadano de calles con poca iluminación y panel municipal para priorizarlas. | Next.js, Prisma, PostgreSQL |
-| [**NeuroCIAM**](https://github.com/Jhanfranco07/NeuroCIAM) ([app](https://neuro-ciam.vercel.app)) | Prototipo de evaluaciones cognitivas y seguimiento para adultos mayores. | React, Vite, TypeScript |
 | [**Warmi Digital**](https://github.com/Jhanfranco07/Warmi-Digital) | Aprendizaje y comunidad para mujeres artesanas. | Next.js, Prisma, PostgreSQL |
 | [**Detector de emociones**](https://github.com/Jhanfranco07/Detector-emociones) | Reconoce emociones faciales con una CNN y responde con un modelo de lenguaje. | Keras, OpenCV, Gradio |
 
