@@ -33,7 +33,7 @@ Soy desarrollador fullstack y estudiante de Ingeniería de Sistemas en Lima, Per
     <td width="50%" valign="top">
       <a href="https://study-flow-ai-usil.vercel.app/"><img src="assets/studyflow.webp" width="100%" alt="Portada de StudyFlowAI" /></a>
       <h3>StudyFlowAI</h3>
-      <p>Organiza tareas, cursos, exámenes y horarios, con un asistente de IA que conoce el contexto académico del estudiante.</p>
+      <p>Organiza tareas, cursos, exámenes y trabajos grupales en una sola semana, con un asistente de IA que conoce el contexto académico del estudiante.</p>
       <p><i>React, TypeScript, Node.js, Express, PostgreSQL, OpenAI</i></p>
       <p><a href="https://study-flow-ai-usil.vercel.app/"><b>Abrir app</b></a></p>
     </td>
